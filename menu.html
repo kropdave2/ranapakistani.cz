@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hlavní Menu | RANA Pakistani Restaurant</title>
+    <meta name="description" content="Kompletní menu RANA Pakistani Restaurant - polévky, předkrmy, kuřecí, jehněčí, krevety, biryani, vegetariánská jídla, pizza a dezerty.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+    <div class="preloader-logo">RANA</div>
+    <div class="preloader-spinner"></div>
+</div>
+
+<canvas id="particles-canvas"></canvas>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="nav-logo">
+            <div class="nav-logo-icon">R</div>
+            <span class="nav-logo-text">RANA</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Domů</a>
+            <a href="menu.html" class="active">Hlavní Menu</a>
+            <a href="lunch-menu.html">Polední Menu</a>
+            <a href="napoje.html">Nápoje</a>
+            <a href="galerie.html">Galerie</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="kontakt.html#rezervace" class="nav-cta">Rezervace</a>
+        </div>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<div class="mobile-nav">
+    <div class="mobile-nav-inner">
+        <a href="index.html">Domů</a>
+        <a href="menu.html">Hlavní Menu</a>
+        <a href="lunch-menu.html">Polední Menu</a>
+        <a href="napoje.html">Nápoje</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="kontakt.html#rezervace">Rezervace</a>
+    </div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+        <div class="section-label" data-aos="fade-up">Naše nabídka</div>
+        <h1 class="section-title" data-aos="fade-up" data-aos-delay="100">Hlavní <span>Menu</span></h1>
+        <div class="gold-divider" data-aos="fade-up" data-aos-delay="150"></div>
+        <p class="section-desc" data-aos="fade-up" data-aos-delay="200">Kompletní nabídka autentických pákistánských, indických a italských pokrmů připravovaných s láskou a z čerstvých ingrediencí.</p>
+        <div class="page-breadcrumb" data-aos="fade-up" data-aos-delay="250">
+            <a href="index.html">Domů</a> <span>/</span> Hlavní Menu
+        </div>
+    </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section">
+    <div class="container">
+
+        <!-- Category Navigation -->
+        <div class="menu-category-nav-wrapper" data-aos="fade-up">
+            <div class="menu-category-nav-inner">
+                <span class="menu-nav-label"><i class="fas fa-sliders"></i> Filtrovat podle kategorie</span>
+                <div class="menu-category-nav">
+                    <button class="menu-cat-btn active" data-cat="all"><i class="fas fa-th-large"></i> Vše</button>
+                    <button class="menu-cat-btn" data-cat="polevky"><i class="fas fa-bowl-food"></i> Polévky</button>
+                    <button class="menu-cat-btn" data-cat="predkrmy"><i class="fas fa-plate-wheat"></i> Předkrmy</button>
+                    <button class="menu-cat-btn" data-cat="kureci"><i class="fas fa-drumstick-bite"></i> Kuřecí</button>
+                    <button class="menu-cat-btn" data-cat="jehneci"><i class="fas fa-fire-flame-curved"></i> Jehněčí</button>
+                    <button class="menu-cat-btn" data-cat="krevety"><i class="fas fa-shrimp"></i> Krevety</button>
+                    <button class="menu-cat-btn" data-cat="biryani"><i class="fas fa-bowl-rice"></i> Biryani</button>
+                    <button class="menu-cat-btn" data-cat="speciality"><i class="fas fa-star"></i> Speciality</button>
+                    <button class="menu-cat-btn" data-cat="vegetarianska"><i class="fas fa-leaf"></i> Vegetariánská</button>
+                    <button class="menu-cat-btn" data-cat="salaty"><i class="fas fa-seedling"></i> Saláty</button>
+                    <button class="menu-cat-btn" data-cat="prilohy"><i class="fas fa-bread-slice"></i> Přílohy</button>
+                    <button class="menu-cat-btn" data-cat="pizza"><i class="fas fa-pizza-slice"></i> Pizza</button>
+                    <button class="menu-cat-btn" data-cat="dezerty"><i class="fas fa-ice-cream"></i> Dezerty</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== POLÉVKY ==================== -->
+        <div class="menu-category" data-category="polevky">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Polévky · <span>Soup</span></h2>
+                <p class="menu-category-sub">Tradiční pákistánské polévky</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Dal Soup</h3>
+                            <span class="menu-item-weight">0.2 l</span>
+                        </div>
+                        <span class="menu-item-price">35 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Čočková polévka</p>
+                    <p class="menu-item-desc-en">Lentil soup</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Murgh Soup</h3>
+                            <span class="menu-item-weight">0.2 l · Alergeny: 1, 3</span>
+                        </div>
+                        <span class="menu-item-price">40 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí polévka s vejcem</p>
+                    <p class="menu-item-desc-en">Chicken soup with egg</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== PŘEDKRMY ==================== -->
+        <div class="menu-category" data-category="predkrmy">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Předkrmy · <span>Starters</span></h2>
+                <p class="menu-category-sub">Křupavé pakory, samosa a grilované speciality z tandoor pece</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Pakora</h3><span class="menu-item-weight">50 g</span></div>
+                        <span class="menu-item-price">80 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Smažené kousky brambor, cibule a papriky v čočkovém těstíčku</p>
+                    <p class="menu-item-desc-en">Fried potato, onion & pepper in lentil batter</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Mushroom Pakora</h3><span class="menu-item-weight">50 g</span></div>
+                        <span class="menu-item-price">80 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Smažené kousky žampionů v čočkovém těstíčku</p>
+                    <p class="menu-item-desc-en">Fried mushroom pieces in lentil batter</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Mirch Pakora</h3><span class="menu-item-weight">50 g</span></div>
+                        <span class="menu-item-price">80 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Smažené plátky papriky v čočkovém těstíčku</p>
+                    <p class="menu-item-desc-en">Fried pepper slices in lentil batter</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Samosa</h3><span class="menu-item-weight">2 ks · Alergen: 1</span></div>
+                        <span class="menu-item-price">90 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Taštičky plněné zeleninovou směsí</p>
+                    <p class="menu-item-desc-en">Pastry filled with vegetable mix</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Keema Samosa</h3><span class="menu-item-weight">2 ks · Alergen: 1</span></div>
+                        <span class="menu-item-price">105 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Taštičky plněné mletým masem</p>
+                    <p class="menu-item-desc-en">Pastry filled with minced meat</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Murgh Pakora</h3><span class="menu-item-weight">100 g</span></div>
+                        <span class="menu-item-price">105 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí nudličky obalované v čočkovém těstíčku</p>
+                    <p class="menu-item-desc-en">Chicken strips in lentil batter</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Seekh Kebab</h3><span class="menu-item-weight">100 g · Alergen: 3</span></div>
+                        <span class="menu-item-price">130 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Grilované šišky z mletého hovězího masa</p>
+                    <p class="menu-item-desc-en">Grilled minced beef kebab skewers</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Murgh Tikka</h3><span class="menu-item-weight">100 g · Alergen: 7</span></div>
+                        <span class="menu-item-price">125 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Grilované kousky marinovaného kuřecího masa</p>
+                    <p class="menu-item-desc-en">Grilled marinated chicken pieces</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Chappli Kebab</h3><span class="menu-item-weight">100 g</span></div>
+                        <span class="menu-item-price">140 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Karbanátky z mletého masa s muškátovým květem a bobkovým listem</p>
+                    <p class="menu-item-desc-en">Minced meat patties with mace & bay leaf</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Tikka Boti</h3><span class="menu-item-weight">100 g</span></div>
+                        <span class="menu-item-price">135 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Grilované kuřecí kousky v pikantním koření</p>
+                    <p class="menu-item-desc-en">Grilled chicken in spicy marinade</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag spicy">Pikantní</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Jingha Pakora</h3><span class="menu-item-weight">80 g · Alergen: 14</span></div>
+                        <span class="menu-item-price">240 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Smažené krevety v čočkovém těstíčku</p>
+                    <p class="menu-item-desc-en">Fried prawns in lentil batter</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Losos Tikka</h3><span class="menu-item-weight">150 g · Alergeny: 4, 7</span></div>
+                        <span class="menu-item-price">275 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Grilovaný losos marinovaný v tradiční pakistanské omáčce</p>
+                    <p class="menu-item-desc-en">Grilled salmon in traditional Pakistani marinade</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Grill Jingha</h3><span class="menu-item-weight">80 g · Alergen: 14</span></div>
+                        <span class="menu-item-price">275 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Pikantní grilované krevety</p>
+                    <p class="menu-item-desc-en">Spicy grilled tiger prawns</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag spicy">Pikantní</span></div>
+                </div>
+            </div>
+
+            <!-- Special Starters sub-section -->
+            <div class="menu-category-header" style="margin-top: 50px;">
+                <h2 class="menu-category-title">Special <span>Starters</span></h2>
+                <p class="menu-category-sub">Speciální předkrmy pro sdílení</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Vegetarian Starter</h3><span class="menu-item-weight">Alergen: 1</span></div>
+                        <span class="menu-item-price">190 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Smažené kousky cibule, brambor, žampionů a paprik v čočkovém těstíčku</p>
+                    <p class="menu-item-desc-en">Mixed vegetable platter in lentil batter</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Mixed Grill Starter</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">350 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Grilovaná směs kuřecího, kebab, losos a krevety</p>
+                    <p class="menu-item-desc-en">Grilled mix of chicken, kebab, salmon & prawns</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== KUŘECÍ ==================== -->
+        <div class="menu-category" data-category="kureci">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Kuřecí · Murgh · <span>Chicken</span></h2>
+                <p class="menu-category-sub">Porce 120 g kuřecího masa v tradiční omáčce</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Curry</h3>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso v kari omáčce</p>
+                    <p class="menu-item-desc-en">Chicken in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Bhuna</h3>
+                        <span class="menu-item-price">215 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s rajčatovou omáčkou a zázvorem</p>
+                    <p class="menu-item-desc-en">Chicken with tomato sauce & ginger</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Podiena</h3>
+                        <span class="menu-item-price">215 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s mátovou omáčkou</p>
+                    <p class="menu-item-desc-en">Chicken in mint sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Palak</h3>
+                        <span class="menu-item-price">215 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso se špenátem</p>
+                    <p class="menu-item-desc-en">Chicken with spinach</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Chana</h3>
+                        <span class="menu-item-price">215 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s cizrnou v kari omáčce</p>
+                    <p class="menu-item-desc-en">Chicken with chickpeas in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Matter</h3>
+                        <span class="menu-item-price">215 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso se zeleným hráškem v kari omáčce</p>
+                    <p class="menu-item-desc-en">Chicken with green peas in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Aloo</h3>
+                        <span class="menu-item-price">215 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s bramborem v kari omáčce</p>
+                    <p class="menu-item-desc-en">Chicken with potatoes in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Dal</h3>
+                        <span class="menu-item-price">215 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s čočkou v kari omáčce</p>
+                    <p class="menu-item-desc-en">Chicken with lentils in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Murgh Jelfrezi</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">215 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s cibulí, paprikou, rajčaty a zázvorem</p>
+                    <p class="menu-item-desc-en">Chicken with onion, pepper, tomatoes & ginger</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Patia</h3>
+                        <span class="menu-item-price">215 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s cibulí, česnekem, zázvorem, paprikami a kečupem</p>
+                    <p class="menu-item-desc-en">Chicken with onion, garlic, ginger, peppers & ketchup</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Tinda</h3>
+                        <span class="menu-item-price">215 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s Tindou v kari omáčce</p>
+                    <p class="menu-item-desc-en">Chicken with Tinda in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Dhania</h3>
+                        <span class="menu-item-price">215 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s koriandrovou omáčkou</p>
+                    <p class="menu-item-desc-en">Chicken in coriander sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Gobhi</h3>
+                        <span class="menu-item-price">230 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s květákem v kari omáčce</p>
+                    <p class="menu-item-desc-en">Chicken with cauliflower in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Murgh Dopiaza</h3><span class="menu-item-weight">Alergeny: 7, 11</span></div>
+                        <span class="menu-item-price">230 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s cibulí, česnekem, zázvorem, paprikami, smaženou cibulkou zjemněné smetanou</p>
+                    <p class="menu-item-desc-en">Chicken with onion, garlic, ginger, peppers & cream</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Vindaloo</h3>
+                        <span class="menu-item-price">230 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso ve velmi ostré omáčce</p>
+                    <p class="menu-item-desc-en">Chicken in very hot sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag spicy">Velmi ostré 🔥🔥🔥</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Murgh Korma</h3><span class="menu-item-weight">Alergeny: 7, 8</span></div>
+                        <span class="menu-item-price">230 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso se smetanovou omáčkou a mandlemi</p>
+                    <p class="menu-item-desc-en">Chicken with cream sauce & almonds</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Murgh Butter</h3><span class="menu-item-weight">Alergeny: 7, 8</span></div>
+                        <span class="menu-item-price">230 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso ve smetanové omáčce s máslem a sušeným ovocem</p>
+                    <p class="menu-item-desc-en">Chicken in butter cream sauce with dried fruits</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Bhindi</h3>
+                        <span class="menu-item-price">230 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso s okrou a cibulí</p>
+                    <p class="menu-item-desc-en">Chicken with okra & onion</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Murgh Ginger</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">230 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso v zázvorové omáčce</p>
+                    <p class="menu-item-desc-en">Chicken in ginger sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Murgh Rogan Josh</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">230 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso v jemné omáčce s velmi aromatickým kořením</p>
+                    <p class="menu-item-desc-en">Chicken in aromatic spice sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Murgh White Karahi</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">230 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso v omáčce s bílým pepřem a kurkumou</p>
+                    <p class="menu-item-desc-en">Chicken with white pepper & turmeric sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Murgh Tikka Masala</h3><span class="menu-item-weight">Alergeny: 7, 8</span></div>
+                        <span class="menu-item-price">230 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Grilované kuřecí maso v pikantní smetanové omáčce s kešu ořechy</p>
+                    <p class="menu-item-desc-en">Grilled chicken in spicy cream sauce with cashew nuts</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag">⭐ Oblíbené</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Balti</h3>
+                        <span class="menu-item-price">230 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso v omáčce s drcenými rajčaty, zázvorovou pastou a drceným koriandrem</p>
+                    <p class="menu-item-desc-en">Chicken in crushed tomato, ginger & coriander sauce</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== JEHNĚČÍ ==================== -->
+        <div class="menu-category" data-category="jehneci">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Jehněčí · Gosht · <span>Lamb</span></h2>
+                <p class="menu-category-sub">Porce 120 g jehněčího masa v tradiční omáčce</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Curry</h3>
+                        <span class="menu-item-price">240 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso v kari omáčce</p>
+                    <p class="menu-item-desc-en">Lamb in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Bhuna</h3>
+                        <span class="menu-item-price">250 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso v rajčatové omáčce se zázvorem</p>
+                    <p class="menu-item-desc-en">Lamb in tomato sauce with ginger</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Aloo</h3>
+                        <span class="menu-item-price">250 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso s bramborem v kari omáčce</p>
+                    <p class="menu-item-desc-en">Lamb with potatoes in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Vindaloo</h3>
+                        <span class="menu-item-price">250 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso ve velmi ostré omáčce</p>
+                    <p class="menu-item-desc-en">Lamb in very hot sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag spicy">Velmi ostré 🔥🔥🔥</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Palak</h3>
+                        <span class="menu-item-price">250 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso se špenátem</p>
+                    <p class="menu-item-desc-en">Lamb with spinach</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Matter</h3>
+                        <span class="menu-item-price">250 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso se zeleným hráškem</p>
+                    <p class="menu-item-desc-en">Lamb with green peas</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Chana</h3>
+                        <span class="menu-item-price">250 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso s cizrnou</p>
+                    <p class="menu-item-desc-en">Lamb with chickpeas</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Dal</h3>
+                        <span class="menu-item-price">250 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso s čočkou v kari omáčce</p>
+                    <p class="menu-item-desc-en">Lamb with lentils in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Gosht Jelfrezi</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">250 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso s cibulí, paprikou, zázvorem a rajčaty</p>
+                    <p class="menu-item-desc-en">Lamb with onion, pepper, ginger & tomatoes</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Patia</h3>
+                        <span class="menu-item-price">250 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso s cibulí, česnekem, zázvorem, paprikami a kečupem</p>
+                    <p class="menu-item-desc-en">Lamb with onion, garlic, ginger, peppers & ketchup</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Gobhi</h3>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso s květákem v kari omáčce</p>
+                    <p class="menu-item-desc-en">Lamb with cauliflower in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Gosht Dopiaza</h3><span class="menu-item-weight">Alergeny: 7, 11</span></div>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso s česnekem, zázvorem, paprikami, smaženou cibulkou zjemněné smetanou</p>
+                    <p class="menu-item-desc-en">Lamb with garlic, ginger, peppers, fried onion & cream</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Tinda</h3>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso s Tindou v kari omáčce</p>
+                    <p class="menu-item-desc-en">Lamb with Tinda in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Dhania</h3>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso v koriandrové omáčce</p>
+                    <p class="menu-item-desc-en">Lamb in coriander sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Podiena</h3>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso v mátové omáčce</p>
+                    <p class="menu-item-desc-en">Lamb in mint sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Bhindi</h3>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso s okrou a cibulí</p>
+                    <p class="menu-item-desc-en">Lamb with okra & onion</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Gosht Korma</h3><span class="menu-item-weight">Alergeny: 7, 8</span></div>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso ve smetanové omáčce s mandlemi</p>
+                    <p class="menu-item-desc-en">Lamb in cream sauce with almonds</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Gosht Rogan Josh</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso v jemné omáčce s velmi aromatickým kořením</p>
+                    <p class="menu-item-desc-en">Lamb in aromatic spice sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Gosht White Karahi</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso v omáčce s bílým pepřem a kurkumou</p>
+                    <p class="menu-item-desc-en">Lamb with white pepper & turmeric sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Balti Karahi</h3>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso v omáčce s drcenými rajčaty, zázvorovou pastou a drceným koriandrem</p>
+                    <p class="menu-item-desc-en">Lamb in crushed tomato, ginger & coriander sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Gosht Ginger</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso v zázvorové omáčce</p>
+                    <p class="menu-item-desc-en">Lamb in ginger sauce</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== KREVETY ==================== -->
+        <div class="menu-category" data-category="krevety">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Krevety · Prawn · <span>Jingha</span></h2>
+                <p class="menu-category-sub">Krevety a tygří krevety v tradičních pákistánských omáčkách · Alergen: 14</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Prawn Curry</h3>
+                        <span class="menu-item-price">275 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Krevety v kari omáčce</p>
+                    <p class="menu-item-desc-en">Prawns in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Prawn Bhuna</h3>
+                        <span class="menu-item-price">275 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Krevety v rajčatové omáčce se zázvorem</p>
+                    <p class="menu-item-desc-en">Prawns in tomato sauce with ginger</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Prawn Palak</h3>
+                        <span class="menu-item-price">275 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Krevety se špenátem v kari omáčce</p>
+                    <p class="menu-item-desc-en">Prawns with spinach in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Prawn Korma</h3><span class="menu-item-weight">Alergeny: 7, 8, 14</span></div>
+                        <span class="menu-item-price">290 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Krevety ve smetanové omáčce s mandlemi</p>
+                    <p class="menu-item-desc-en">Prawns in cream sauce with almonds</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Prawn Tikka Masala</h3><span class="menu-item-weight">Alergeny: 7, 8, 14</span></div>
+                        <span class="menu-item-price">290 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Krevety v pikantní smetanové omáčce s kešu ořechy</p>
+                    <p class="menu-item-desc-en">Prawns in spicy cream sauce with cashew nuts</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Jingha Curry</h3>
+                        <span class="menu-item-price">340 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tygří krevety v kari omáčce</p>
+                    <p class="menu-item-desc-en">Tiger prawns in curry sauce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Jingha Korma</h3><span class="menu-item-weight">Alergeny: 7, 8, 14</span></div>
+                        <span class="menu-item-price">355 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tygří krevety ve smetanové omáčce s mandlemi</p>
+                    <p class="menu-item-desc-en">Tiger prawns in cream sauce with almonds</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Jingha Tikka Masala</h3><span class="menu-item-weight">Alergeny: 7, 8, 14</span></div>
+                        <span class="menu-item-price">355 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tygří krevety v pikantní smetanové omáčce s kešu ořechy</p>
+                    <p class="menu-item-desc-en">Tiger prawns in spicy cream sauce with cashew nuts</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== BIRYANI ==================== -->
+        <div class="menu-category" data-category="biryani">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Rizota · <span>Biryani</span></h2>
+                <p class="menu-category-sub">Aromatická basmati rýže smíchaná s masem a tradiční směsí koření</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Sabzi Biryani</h3>
+                        <span class="menu-item-price">245 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Zeleninová směs smíchaná s rýží a kořením</p>
+                    <p class="menu-item-desc-en">Vegetable mix with rice & spices</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Biryani</h3>
+                        <span class="menu-item-price">265 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso smíchané s rýží a kořením</p>
+                    <p class="menu-item-desc-en">Chicken with rice & spices</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Murgh Tikka Biryani</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">270 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Grilované kuřecí maso smíchané s rýží a kořením</p>
+                    <p class="menu-item-desc-en">Grilled chicken with rice & spices</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag">⭐ Oblíbené</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Keema Biryani</h3>
+                        <span class="menu-item-price">275 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Mleté hovězí maso smíchané s rýží a kořením</p>
+                    <p class="menu-item-desc-en">Minced beef with rice & spices</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Biryani</h3>
+                        <span class="menu-item-price">300 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso smíchané s rýží a kořením</p>
+                    <p class="menu-item-desc-en">Lamb with rice & spices</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag">⭐ Oblíbené</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Prawn Biryani</h3><span class="menu-item-weight">Alergen: 14</span></div>
+                        <span class="menu-item-price">345 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Krevety smíchané s rýží a kořením</p>
+                    <p class="menu-item-desc-en">Prawns with rice & spices</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Jingha Biryani</h3><span class="menu-item-weight">Alergen: 14</span></div>
+                        <span class="menu-item-price">375 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tygří krevety smíchané s rýží a kořením</p>
+                    <p class="menu-item-desc-en">Tiger prawns with rice & spices</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== SPECIALITY PRO 2 ==================== -->
+        <div class="menu-category" data-category="speciality">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Speciality pro 2 Osoby · <span>Specialities for 2</span></h2>
+                <p class="menu-category-sub">Velké porce připravované ve speciální RANA omáčce · Alergen: 7</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Murgh Karahi</h3>
+                        <span class="menu-item-price">550 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuřecí maso ve speciální omáčce z RANA — pro 2 osoby</p>
+                    <p class="menu-item-desc-en">Chicken in special RANA sauce — for 2 persons</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag">⭐ Specialita RANA</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gosht Karahi</h3>
+                        <span class="menu-item-price">625 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jehněčí maso ve speciální omáčce z RANA — pro 2 osoby</p>
+                    <p class="menu-item-desc-en">Lamb in special RANA sauce — for 2 persons</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag">⭐ Specialita RANA</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== VEGETARIÁNSKÁ ==================== -->
+        <div class="menu-category" data-category="vegetarianska">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Vegetariánská Jídla · <span>Vegetarian</span></h2>
+                <p class="menu-category-sub">Porce 120 g · Čerstvá zelenina, čočka a paneer v tradičních omáčkách</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Sabzi Madras</h3>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Míchaná zelenina ve středně ostré omáčce</p>
+                    <p class="menu-item-desc-en">Mixed vegetables in medium hot sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Dal</h3>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Čočka v kari omáčce</p>
+                    <p class="menu-item-desc-en">Lentils in curry sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Palak</h3>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Špenát v kari omáčce</p>
+                    <p class="menu-item-desc-en">Spinach in curry sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Dal Palak</h3>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Čočka se špenátem v kari omáčce</p>
+                    <p class="menu-item-desc-en">Lentils with spinach in curry sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Mixed Sabzi</h3>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Špenát, asijský hrášek, brambory a zelený hrášek</p>
+                    <p class="menu-item-desc-en">Spinach, Asian peas, potatoes & green peas</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Aloo Chana</h3>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Brambory s cizrnou v kari omáčce</p>
+                    <p class="menu-item-desc-en">Potatoes with chickpeas in curry sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Aloo Matter</h3>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Brambory se zeleným hráškem v kari omáčce</p>
+                    <p class="menu-item-desc-en">Potatoes with green peas in curry sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Aloo Palak</h3>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Brambory se špenátem v kari omáčce</p>
+                    <p class="menu-item-desc-en">Potatoes with spinach in curry sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Aloo Gobhi</h3>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Květák s brambory v kari omáčce</p>
+                    <p class="menu-item-desc-en">Cauliflower with potatoes in curry sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Aloo Tinda</h3>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Brambory s Tindou v kari omáčce</p>
+                    <p class="menu-item-desc-en">Potatoes with Tinda in curry sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Dal Tinda</h3>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Čočka s Tindou v kari omáčce</p>
+                    <p class="menu-item-desc-en">Lentils with Tinda in curry sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Jelfrezi</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Cibule, paprika a zelený hrášek v kari omáčce</p>
+                    <p class="menu-item-desc-en">Onion, pepper & green peas in curry sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Sabzi Korma</h3><span class="menu-item-weight">Alergeny: 7, 8</span></div>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Brambory s asijským hráškem a žampiony ve smetanové omáčce s mandlemi</p>
+                    <p class="menu-item-desc-en">Potatoes with Asian peas & mushrooms in cream sauce with almonds</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Bhindi</h3>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Okra s cibulí a rajčaty</p>
+                    <p class="menu-item-desc-en">Okra with onion & tomatoes</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegan</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Palak Paneer</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Špenát s domácím sýrem</p>
+                    <p class="menu-item-desc-en">Spinach with homemade cheese</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span><span class="menu-item-tag">⭐ Oblíbené</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Kari Pakora</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Speciální jogurtová omáčka s čočkou a kořením</p>
+                    <p class="menu-item-desc-en">Special yogurt sauce with lentils & spices</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Soya Dopiaza</h3><span class="menu-item-weight">Alergeny: 6, 7, 11</span></div>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Soja s česnekem, zázvorem, paprikami, smaženou cibulkou, zjemněné smetanou</p>
+                    <p class="menu-item-desc-en">Soy with garlic, ginger, peppers, fried onion & cream</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Vegetable Ginger</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Míchaná zelenina ve speciální omáčce se zázvorem</p>
+                    <p class="menu-item-desc-en">Mixed vegetables in special ginger sauce</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Paneer Tikka Masala</h3><span class="menu-item-weight">Alergeny: 1, 7</span></div>
+                        <span class="menu-item-price">205 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Domácí sýr v pikantní smetanové omáčce s kešu ořechy a tikka masala kořením</p>
+                    <p class="menu-item-desc-en">Homemade cheese in spicy cream sauce with cashew nuts & tikka masala</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánské</span><span class="menu-item-tag">⭐ Oblíbené</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== SALÁTY ==================== -->
+        <div class="menu-category" data-category="salaty">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Saláty · <span>Salads</span></h2>
+                <p class="menu-category-sub">Čerstvé saláty jako příloha nebo lehký oběd</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Šopský salát</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">80 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Rajčata, okurky, papriky a balkánský sýr</p>
+                    <p class="menu-item-desc-en">Tomatoes, cucumbers, peppers & Balkan cheese</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Salát Napoli</h3><span class="menu-item-weight">Alergeny: 3, 7</span></div>
+                        <span class="menu-item-price">90 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Paprika, rajčata, cibule, okurky, olivy, vejce a jogurtovo-majonézová omáčka</p>
+                    <p class="menu-item-desc-en">Peppers, tomatoes, onion, cucumbers, olives, egg & yogurt-mayo dressing</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Salát Al Tono</h3><span class="menu-item-weight">Alergen: 3</span></div>
+                        <span class="menu-item-price">95 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Rajčata, okurky, cibule, tuňák, vejce, sýr a olivy</p>
+                    <p class="menu-item-desc-en">Tomatoes, cucumbers, onion, tuna, egg, cheese & olives</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Krabí salát</h3><span class="menu-item-weight">Alergeny: 3, 7, 14</span></div>
+                        <span class="menu-item-price">105 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Rajčata, cibule, krabí maso, vejce, jogurtovo-majonézová omáčka</p>
+                    <p class="menu-item-desc-en">Tomatoes, onion, crab meat, egg & yogurt-mayo dressing</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Salát Fitnes</h3><span class="menu-item-weight">Alergen: 7</span></div>
+                        <span class="menu-item-price">105 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Rajčata, okurky, hrášek, cibule, žampiony, olivy, grilované kuře, paprika</p>
+                    <p class="menu-item-desc-en">Tomatoes, cucumbers, peas, onion, mushrooms, olives, grilled chicken & peppers</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== PŘÍLOHY ==================== -->
+        <div class="menu-category" data-category="prilohy">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Přílohy · <span>Side Dishes</span></h2>
+                <p class="menu-category-sub">Rýže a čerstvě pečený chléb z tandoor pece</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Chawal</h3>
+                        <span class="menu-item-price">60 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Pákistánská Basmati rýže na másle s kořením</p>
+                    <p class="menu-item-desc-en">Pakistani Basmati rice with butter & spices</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Chawal Mattar</h3>
+                        <span class="menu-item-price">65 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Pákistánská Basmati rýže na másle s hráškem a kořením</p>
+                    <p class="menu-item-desc-en">Pakistani Basmati rice with butter, peas & spices</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Chappati</h3><span class="menu-item-weight">Alergen: 1</span></div>
+                        <span class="menu-item-price">40 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Originální placky čapati pečené na speciální pánvi</p>
+                    <p class="menu-item-desc-en">Traditional chapati bread baked on special pan</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Naan</h3><span class="menu-item-weight">Alergeny: 1, 7</span></div>
+                        <span class="menu-item-price">50 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kvasnicový chléb pečený v tandoor peci</p>
+                    <p class="menu-item-desc-en">Yeast bread baked in tandoor oven</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Garlic Naan</h3><span class="menu-item-weight">Alergeny: 1, 7</span></div>
+                        <span class="menu-item-price">55 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kvasnicový chléb s česnekem pečený v tandoor peci</p>
+                    <p class="menu-item-desc-en">Garlic bread baked in tandoor oven</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag">⭐ Oblíbené</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Butter Naan</h3><span class="menu-item-weight">Alergeny: 1, 7</span></div>
+                        <span class="menu-item-price">55 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kvasnicový chléb s máslem pečený v tandoor peci</p>
+                    <p class="menu-item-desc-en">Butter bread baked in tandoor oven</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== PIZZA ==================== -->
+        <div class="menu-category" data-category="pizza">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Pizza <span>Menu</span></h2>
+                <p class="menu-category-sub">Italská pizza připravená s láskou · Doplňky na pizzu +25 Kč</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Margherita</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">160 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Cipolle</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">165 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, cibule</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Funghi</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">170 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, žampiony</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Prosciutto</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">170 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, šunka</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Salami</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">170 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, salám</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Mozzarella</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">170 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, mozzarella sýr, rajčata</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Napoli</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">170 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, olivy, česnek, rajčata, balkánský sýr</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Siciliana</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">170 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, olivy, feferonky</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag spicy">Pikantní</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Salami Funghi</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">175 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, salám, žampiony</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Vegetariana</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">175 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, rajčata, žampiony, cibule, paprika</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag veg">Vegetariánská</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Popai</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">180 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, špenát, vejce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Hawai</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">180 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, šunka, ananas</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Tonno</h3><span class="menu-item-weight">Alergeny: 1, 3, 4, 7</span></div>
+                        <span class="menu-item-price">180 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, tuňák</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Bolognese</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, mleté maso</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Calzone</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, šunka, žampiony, vejce</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Mista</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, salám, žampiony, šunka</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Capricciosa</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, šunka, žampiony, vejce, artyčoky</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Quattro Stagioni</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, šunka, žampiony, olivy, artyčoky</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Quattro Formaggi</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">185 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, 4 druhy sýrů</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Chicken Pizza</h3><span class="menu-item-weight">Alergeny: 1, 3, 7</span></div>
+                        <span class="menu-item-price">190 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, grilované kuřecí maso</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div><h3 class="menu-item-name">Frutti di Mare</h3><span class="menu-item-weight">Alergeny: 1, 3, 7, 14</span></div>
+                        <span class="menu-item-price">210 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tomatová omáčka, sýr, mořská směs</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== DEZERTY ==================== -->
+        <div class="menu-category" data-category="dezerty">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title">Dezerty · <span>Desserts</span></h2>
+                <p class="menu-category-sub">Tradiční pákistánské sladkosti · Alergeny: 1, 7, 8</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Rasgulla</h3>
+                        <span class="menu-item-price">80 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Kuličky z mléka, citronové šťávy a jogurtu</p>
+                    <p class="menu-item-desc-en">Milk, lemon juice & yogurt balls</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Kulfi</h3>
+                        <span class="menu-item-price">80 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Speciální smetanová pakistanská zmrzlina</p>
+                    <p class="menu-item-desc-en">Special Pakistani cream ice cream</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Mango Kulfi</h3>
+                        <span class="menu-item-price">90 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Speciální smetanová pakistanská zmrzlina s mangem</p>
+                    <p class="menu-item-desc-en">Special Pakistani cream ice cream with mango</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag">⭐ Oblíbené</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-name">Gulab Jamun</h3>
+                        <span class="menu-item-price">80 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Smažené kuličky ze sušeného mléka</p>
+                    <p class="menu-item-desc-en">Deep fried dried milk balls in sugar syrup</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- INFO BANNER -->
+        <div class="info-banner" data-aos="fade-up">
+            <div class="info-banner-item">
+                <i class="fas fa-credit-card"></i>
+                <span><strong>Platbu kartou nepřijímáme</strong> / We do not accept card payments</span>
+            </div>
+            <div class="info-banner-item">
+                <i class="fas fa-ticket-alt"></i>
+                <span><strong>Stravenky</strong> přijímáme pouze ve všední dny na polední menu</span>
+            </div>
+            <div class="info-banner-item">
+                <i class="fas fa-clock"></i>
+                <span>Jídla se připravují <strong>do 22:00</strong></span>
+            </div>
+            <div class="info-banner-item">
+                <i class="fas fa-box"></i>
+                <span>Box s sebou <strong>10 Kč</strong></span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">
+                    <div class="nav-logo-icon">R</div>
+                    <span class="nav-logo-text">RANA</span>
+                </a>
+                <p>Autentická pákistánská a indická kuchyně v srdci Prahy. Tradiční recepty, čerstvé ingredience a vášeň pro vaření.</p>
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/RanaPakistaniRestaurant/" target="_blank" class="footer-social"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank" class="footer-social"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wolt.com/" target="_blank" class="footer-social"><i class="fas fa-motorcycle"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navigace</h4>
+                <a href="index.html">Domů</a>
+                <a href="menu.html">Hlavní Menu</a>
+                <a href="lunch-menu.html">Polední Menu</a>
+                <a href="napoje.html">Nápoje</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="kontakt.html">Kontakt</a>
+            </div>
+            <div class="footer-col">
+                <h4>Kontakt</h4>
+                <p><i class="fas fa-map-marker-alt" style="color:var(--primary);margin-right:8px"></i>Na Dědince 515/12<br>Praha 8, 180 00</p>
+                <p style="margin-top:10px"><i class="fas fa-phone-alt" style="color:var(--primary);margin-right:8px"></i><a href="tel:+420721809084">+420 721 809 084</a></p>
+                <p style="margin-top:10px"><i class="fas fa-envelope" style="color:var(--primary);margin-right:8px"></i><a href="mailto:rezervace@ranapakistani.cz">rezervace@ranapakistani.cz</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Otevírací Doba</h4>
+                <p>Po: 11:30 – 16:00<br>Út–Pá: 11:30 – 22:30<br>So–Ne: 12:00 – 22:30</p>
+                <p style="margin-top:12px"><span class="open-status"></span></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 RANA Pakistani Restaurant. Všechna práva vyhrazena.</p>
+            <p>Na Dědince 515/12, Praha 8 – Libeň</p>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" aria-label="Nahoru"><i class="fas fa-arrow-up"></i></button>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

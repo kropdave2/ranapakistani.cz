@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie | RANA Pakistani Restaurant</title>
+    <meta name="description" content="Galerie RANA Pakistani Restaurant - nahlédněte do naší restaurace a prohlédněte si naše pokrmy.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+    <div class="preloader-logo">RANA</div>
+    <div class="preloader-spinner"></div>
+</div>
+
+<canvas id="particles-canvas"></canvas>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="nav-logo">
+            <div class="nav-logo-icon">R</div>
+            <span class="nav-logo-text">RANA</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Domů</a>
+            <a href="menu.html">Hlavní Menu</a>
+            <a href="lunch-menu.html">Polední Menu</a>
+            <a href="napoje.html">Nápoje</a>
+            <a href="galerie.html" class="active">Galerie</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="kontakt.html#rezervace" class="nav-cta">Rezervace</a>
+        </div>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<div class="mobile-nav">
+    <div class="mobile-nav-inner">
+        <a href="index.html">Domů</a>
+        <a href="menu.html">Hlavní Menu</a>
+        <a href="lunch-menu.html">Polední Menu</a>
+        <a href="napoje.html">Nápoje</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="kontakt.html#rezervace">Rezervace</a>
+    </div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+        <div class="section-label" data-aos="fade-up">Nahlédněte k nám</div>
+        <h1 class="section-title" data-aos="fade-up" data-aos-delay="100">Foto <span>Galerie</span></h1>
+        <div class="gold-divider" data-aos="fade-up" data-aos-delay="150"></div>
+        <p class="section-desc" data-aos="fade-up" data-aos-delay="200">Podívejte se na fotky z naší restaurace, pokrmů a atmosféry. Kliknutím na fotku ji zvětšíte.</p>
+        <div class="page-breadcrumb" data-aos="fade-up" data-aos-delay="250">
+            <a href="index.html">Domů</a> <span>/</span> Galerie
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+    <div class="container">
+        <div class="gallery-grid" data-aos="fade-up">
+            <div class="gallery-item wide">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Interiér restaurace">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&q=80" alt="Chicken Tikka Masala">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=80" alt="Biryani">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=600&q=80" alt="Lamb Biryani">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=600&q=80" alt="Tandoor pec">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item wide">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Restaurace interiér">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=600&q=80" alt="Curry">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80" alt="Naan bread">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1606491956689-2ea866880049?w=600&q=80" alt="Samosa">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80" alt="Kebab">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item wide">
+                <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=800&q=80" alt="Pakistani kuchyně">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Pokrm">
+                <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img src="" alt="Zvětšený obrázek">
+</div>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container" data-aos="fade-up">
+        <div class="section-label">Přijďte ochutnat</div>
+        <h2 class="section-title">Chcete Zažít <span>RANA</span> Naživo?</h2>
+        <p class="section-desc">Rezervujte si stůl a přijďte ochutnat autentické chutě Pákistánu v příjemném prostředí naší restaurace.</p>
+        <div class="hero-buttons" style="margin-top: 30px;">
+            <a href="kontakt.html#rezervace" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Rezervovat Stůl</a>
+            <a href="menu.html" class="btn btn-outline"><i class="fas fa-utensils"></i> Prohlédnout Menu</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">
+                    <div class="nav-logo-icon">R</div>
+                    <span class="nav-logo-text">RANA</span>
+                </a>
+                <p>Autentická pákistánská a indická kuchyně v srdci Prahy. Tradiční recepty, čerstvé ingredience a vášeň pro vaření.</p>
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/RanaPakistaniRestaurant/" target="_blank" class="footer-social"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank" class="footer-social"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wolt.com/" target="_blank" class="footer-social"><i class="fas fa-motorcycle"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navigace</h4>
+                <a href="index.html">Domů</a>
+                <a href="menu.html">Hlavní Menu</a>
+                <a href="lunch-menu.html">Polední Menu</a>
+                <a href="napoje.html">Nápoje</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="kontakt.html">Kontakt</a>
+            </div>
+            <div class="footer-col">
+                <h4>Kontakt</h4>
+                <p><i class="fas fa-map-marker-alt" style="color:var(--primary);margin-right:8px"></i>Na Dědince 515/12<br>Praha 8, 180 00</p>
+                <p style="margin-top:10px"><i class="fas fa-phone-alt" style="color:var(--primary);margin-right:8px"></i><a href="tel:+420721809084">+420 721 809 084</a></p>
+                <p style="margin-top:10px"><i class="fas fa-envelope" style="color:var(--primary);margin-right:8px"></i><a href="mailto:rezervace@ranapakistani.cz">rezervace@ranapakistani.cz</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Otevírací Doba</h4>
+                <p>Po: 11:30 – 16:00<br>Út–Pá: 11:30 – 22:30<br>So–Ne: 12:00 – 22:30</p>
+                <p style="margin-top:12px"><span class="open-status"></span></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 RANA Pakistani Restaurant. Všechna práva vyhrazena.</p>
+            <p>Na Dědince 515/12, Praha 8 – Libeň</p>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" aria-label="Nahoru"><i class="fas fa-arrow-up"></i></button>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

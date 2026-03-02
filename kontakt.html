@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt & Rezervace | RANA Pakistani Restaurant</title>
+    <meta name="description" content="Kontaktujte RANA Pakistani Restaurant – Na Dědince 515/12, Praha 8. Rezervace: +420 721 809 084.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+    <div class="preloader-logo">RANA</div>
+    <div class="preloader-spinner"></div>
+</div>
+
+<canvas id="particles-canvas"></canvas>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="nav-logo">
+            <div class="nav-logo-icon">R</div>
+            <span class="nav-logo-text">RANA</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Domů</a>
+            <a href="menu.html">Hlavní Menu</a>
+            <a href="lunch-menu.html">Polední Menu</a>
+            <a href="napoje.html">Nápoje</a>
+            <a href="galerie.html">Galerie</a>
+            <a href="kontakt.html" class="active">Kontakt</a>
+            <a href="#rezervace" class="nav-cta">Rezervace</a>
+        </div>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<div class="mobile-nav">
+    <div class="mobile-nav-inner">
+        <a href="index.html">Domů</a>
+        <a href="menu.html">Hlavní Menu</a>
+        <a href="lunch-menu.html">Polední Menu</a>
+        <a href="napoje.html">Nápoje</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="#rezervace">Rezervace</a>
+    </div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+        <div class="section-label" data-aos="fade-up">Spojte se s námi</div>
+        <h1 class="section-title" data-aos="fade-up" data-aos-delay="100">Kontakt & <span>Rezervace</span></h1>
+        <div class="gold-divider" data-aos="fade-up" data-aos-delay="150"></div>
+        <p class="section-desc" data-aos="fade-up" data-aos-delay="200">Najdete nás v Praze 8 – Libni. Rezervujte si stůl telefonicky nebo přes formulář.</p>
+        <div class="page-breadcrumb" data-aos="fade-up" data-aos-delay="250">
+            <a href="index.html">Domů</a> <span>/</span> Kontakt
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact">
+    <div class="container">
+        <div class="contact-grid">
+            <!-- LEFT: Info -->
+            <div class="contact-info" data-aos="fade-right">
+                <h2>Kontaktní Informace</h2>
+                <div class="contact-info-item">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h4>Adresa</h4>
+                        <p>Na Dědince 515/12<br>Praha 8 – Libeň, 180 00</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <h4>Telefon</h4>
+                        <p><a href="tel:+420721809084">+420 721 809 084</a></p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h4>Email</h4>
+                        <p><a href="mailto:rezervace@ranapakistani.cz">rezervace@ranapakistani.cz</a></p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-icon"><i class="fab fa-facebook-f"></i></div>
+                    <div>
+                        <h4>Facebook</h4>
+                        <p><a href="https://www.facebook.com/RanaPakistaniRestaurant/" target="_blank">RanaPakistaniRestaurant</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-hours-card">
+                    <h3><i class="fas fa-clock"></i> Otevírací Doba</h3>
+                    <div class="hours-table">
+                        <div class="hours-row">
+                            <span>Pondělí</span>
+                            <span>11:30 – 16:00</span>
+                        </div>
+                        <div class="hours-row">
+                            <span>Úterý – Pátek</span>
+                            <span>11:30 – 22:30</span>
+                        </div>
+                        <div class="hours-row">
+                            <span>Sobota – Neděle</span>
+                            <span>12:00 – 22:30</span>
+                        </div>
+                    </div>
+                    <div class="open-status" style="margin-top: 15px; text-align: center;"></div>
+                </div>
+
+                <!-- Important Notes -->
+                <div class="info-banner" style="margin-top:25px;" data-aos="fade-up">
+                    <h3><i class="fas fa-info-circle"></i> Důležité informace</h3>
+                    <ul>
+                        <li><i class="fas fa-credit-card"></i> Nepřijímáme platební karty – pouze hotovost</li>
+                        <li><i class="fas fa-ticket-alt"></i> Stravenky přijímáme pouze ve všední dny na polední menu</li>
+                        <li><i class="fas fa-fire-burner"></i> Kuchyně se zavírá v 22:00</li>
+                        <li><i class="fas fa-box"></i> Krabička s sebou za 10 Kč</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- RIGHT: Form + Map -->
+            <div class="contact-form-wrapper" data-aos="fade-left">
+                <div id="rezervace" class="contact-form-card">
+                    <h2><i class="fas fa-calendar-check"></i> Online Rezervace</h2>
+                    <p style="color: var(--text-soft); margin-bottom: 25px;">Vyplňte formulář a my se vám ozveme s potvrzením.</p>
+                    <form id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name"><i class="fas fa-user"></i> Jméno *</label>
+                                <input type="text" id="name" name="name" required placeholder="Vaše jméno">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone"><i class="fas fa-phone"></i> Telefon *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+420 ...">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                                <input type="email" id="email" name="email" placeholder="vas@email.cz">
+                            </div>
+                            <div class="form-group">
+                                <label for="guests"><i class="fas fa-users"></i> Počet osob *</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="">Vyberte...</option>
+                                    <option value="1">1 osoba</option>
+                                    <option value="2">2 osoby</option>
+                                    <option value="3">3 osoby</option>
+                                    <option value="4">4 osoby</option>
+                                    <option value="5">5 osob</option>
+                                    <option value="6">6 osob</option>
+                                    <option value="7">7 osob</option>
+                                    <option value="8">8+ osob</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date"><i class="fas fa-calendar"></i> Datum *</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time"><i class="fas fa-clock"></i> Čas *</label>
+                                <select id="time" name="time" required>
+                                    <option value="">Vyberte...</option>
+                                    <option value="11:30">11:30</option>
+                                    <option value="12:00">12:00</option>
+                                    <option value="12:30">12:30</option>
+                                    <option value="13:00">13:00</option>
+                                    <option value="13:30">13:30</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="14:30">14:30</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="15:30">15:30</option>
+                                    <option value="16:00">16:00</option>
+                                    <option value="16:30">16:30</option>
+                                    <option value="17:00">17:00</option>
+                                    <option value="17:30">17:30</option>
+                                    <option value="18:00">18:00</option>
+                                    <option value="18:30">18:30</option>
+                                    <option value="19:00">19:00</option>
+                                    <option value="19:30">19:30</option>
+                                    <option value="20:00">20:00</option>
+                                    <option value="20:30">20:30</option>
+                                    <option value="21:00">21:00</option>
+                                    <option value="21:30">21:30</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message"><i class="fas fa-comment"></i> Poznámka</label>
+                            <textarea id="message" name="message" rows="3" placeholder="Speciální požadavky, alergie, apod."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%; justify-content: center;">
+                            <i class="fas fa-paper-plane"></i> Odeslat Rezervaci
+                        </button>
+                    </form>
+                </div>
+
+                <!-- MAP -->
+                <div class="contact-map" data-aos="fade-up" data-aos-delay="200">
+                    <h3 style="color:var(--white);margin-bottom:15px;"><i class="fas fa-map" style="color:var(--primary);margin-right:10px;"></i> Kde nás najdete</h3>
+                    <div class="map-wrapper">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2559.013!2d14.4665!3d50.1145!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b94a3d8b0b0b1%3A0x88888888!2sNa+D%C4%9Bdince+515%2F12%2C+180+00+Praha+8!5e0!3m2!1scs!2scz!4v1700000000000!5m2!1scs!2scz"
+                            width="100%"
+                            height="350"
+                            style="border:0; border-radius: 15px;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Transport info -->
+                <div class="transport-info" data-aos="fade-up" data-aos-delay="300">
+                    <h3 style="color:var(--white);margin-bottom:15px;"><i class="fas fa-bus" style="color:var(--primary);margin-right:10px;"></i> Doprava</h3>
+                    <div class="transport-grid">
+                        <div class="transport-card">
+                            <i class="fas fa-bus"></i>
+                            <h4>Autobus</h4>
+                            <p>Zastávka Palmovka – autobusy 186, 151, a další</p>
+                        </div>
+                        <div class="transport-card">
+                            <i class="fas fa-train"></i>
+                            <h4>Metro</h4>
+                            <p>Metro B – stanice Palmovka, cca 5 min chůze</p>
+                        </div>
+                        <div class="transport-card">
+                            <i class="fas fa-tram"></i>
+                            <h4>Tramvaj</h4>
+                            <p>Zastávka Palmovka – tramvaje 10, 15, 25, 3</p>
+                        </div>
+                        <div class="transport-card">
+                            <i class="fas fa-car"></i>
+                            <h4>Auto</h4>
+                            <p>Parkování možné v okolních ulicích zdarma</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">
+                    <div class="nav-logo-icon">R</div>
+                    <span class="nav-logo-text">RANA</span>
+                </a>
+                <p>Autentická pákistánská a indická kuchyně v srdci Prahy. Tradiční recepty, čerstvé ingredience a vášeň pro vaření.</p>
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/RanaPakistaniRestaurant/" target="_blank" class="footer-social"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank" class="footer-social"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wolt.com/" target="_blank" class="footer-social"><i class="fas fa-motorcycle"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navigace</h4>
+                <a href="index.html">Domů</a>
+                <a href="menu.html">Hlavní Menu</a>
+                <a href="lunch-menu.html">Polední Menu</a>
+                <a href="napoje.html">Nápoje</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="kontakt.html">Kontakt</a>
+            </div>
+            <div class="footer-col">
+                <h4>Kontakt</h4>
+                <p><i class="fas fa-map-marker-alt" style="color:var(--primary);margin-right:8px"></i>Na Dědince 515/12<br>Praha 8, 180 00</p>
+                <p style="margin-top:10px"><i class="fas fa-phone-alt" style="color:var(--primary);margin-right:8px"></i><a href="tel:+420721809084">+420 721 809 084</a></p>
+                <p style="margin-top:10px"><i class="fas fa-envelope" style="color:var(--primary);margin-right:8px"></i><a href="mailto:rezervace@ranapakistani.cz">rezervace@ranapakistani.cz</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Otevírací Doba</h4>
+                <p>Po: 11:30 – 16:00<br>Út–Pá: 11:30 – 22:30<br>So–Ne: 12:00 – 22:30</p>
+                <p style="margin-top:12px"><span class="open-status"></span></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 RANA Pakistani Restaurant. Všechna práva vyhrazena.</p>
+            <p>Na Dědince 515/12, Praha 8 – Libeň</p>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" aria-label="Nahoru"><i class="fas fa-arrow-up"></i></button>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

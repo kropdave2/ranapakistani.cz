@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RANA Pakistani Restaurant | Autentická Pákistánská Kuchyně v Praze</title>
+    <meta name="description" content="RANA Pakistani Restaurant - Autentická pákistánská a indická kuchyně v Praze 8. Tandoor speciality, biryani, curry a čerstvé naan. Rozvoz přes Wolt.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+    <div class="preloader-logo">RANA</div>
+    <div class="preloader-spinner"></div>
+</div>
+
+<!-- PARTICLES -->
+<canvas id="particles-canvas"></canvas>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="nav-logo">
+            <div class="nav-logo-icon">R</div>
+            <span class="nav-logo-text">RANA</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html" class="active">Domů</a>
+            <a href="menu.html">Hlavní Menu</a>
+            <a href="lunch-menu.html">Polední Menu</a>            <a href="napoje.html">Nápoje</a>            <a href="galerie.html">Galerie</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="kontakt.html#rezervace" class="nav-cta">Rezervace</a>
+        </div>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav">
+    <div class="mobile-nav-inner">
+        <a href="index.html">Domů</a>
+        <a href="menu.html">Hlavní Menu</a>
+        <a href="lunch-menu.html">Polední Menu</a>
+        <a href="napoje.html">Nápoje</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="kontakt.html#rezervace">Rezervace</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-content" data-aos="fade-right">
+                <div class="hero-badge"><i class="fas fa-star"></i> Autentická Pákistánská Kuchyně v Praze</div>
+                <h1 class="hero-title">RANA <span>Pakistani Restaurant</span></h1>
+                <p class="hero-script"><span class="typed-text" data-phrases="Chuť Pákistánu v srdci Prahy|Tandoor speciality & Biryani|Tradiční recepty, moderní přístup|Vaříme pro vás přes 20 let">Chuť Pákistánu v srdci Prahy</span></p>
+                <p class="hero-desc">Objevte kouzelné chutě autentické pákistánské kuchyně připravované z čerstvých ingrediencí tradičními metodami v tandoor peci.</p>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="btn btn-primary"><i class="fas fa-utensils"></i> Prohlédnout Menu</a>
+                    <a href="kontakt.html#rezervace" class="btn btn-outline"><i class="fas fa-calendar-check"></i> Rezervovat Stůl</a>
+                </div>
+                <div class="hero-trust">
+                    <div class="hero-trust-item">
+                        <i class="fas fa-clock"></i>
+                        <span>20+ let tradice</span>
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="fas fa-fire"></i>
+                        <span>Tandoor pec</span>
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="fas fa-motorcycle"></i>
+                        <span>Rozvoz Wolt</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-col" data-aos="fade-left" data-aos-delay="200">
+                <div class="hero-image-main">
+                    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=600&q=80" alt="Lamb Tikka Biryani">
+                </div>
+                <div class="hero-image-small hero-image-small-1">
+                    <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=400&q=80" alt="Pakistani food">
+                </div>
+                <div class="hero-image-small hero-image-small-2">
+                    <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=400&q=80" alt="Pakistani cuisine">
+                </div>
+                <div class="hero-badge-float">
+                    <div class="hero-badge-float-number">20+</div>
+                    <div class="hero-badge-float-text">Let tradice</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hero-scroll">
+        Scroll<br>
+        <i class="fas fa-chevron-down"></i>
+    </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+    <div class="marquee-track">
+        <span class="marquee-item">Tandoor Speciality <i class="fas fa-circle"></i></span>
+        <span class="marquee-item">Čerstvé Naan <i class="fas fa-circle"></i></span>
+        <span class="marquee-item">Kuřecí Tikka Masala <i class="fas fa-circle"></i></span>
+        <span class="marquee-item">Biryani <i class="fas fa-circle"></i></span>
+        <span class="marquee-item">Jehněčí Karahi <i class="fas fa-circle"></i></span>
+        <span class="marquee-item">Lassi & Mango Lassi <i class="fas fa-circle"></i></span>
+        <span class="marquee-item">Seekh Kebab <i class="fas fa-circle"></i></span>
+        <span class="marquee-item">Polední Menu 130 Kč <i class="fas fa-circle"></i></span>
+        <span class="marquee-item">Rozvoz přes Wolt <i class="fas fa-circle"></i></span>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-images" data-aos="fade-right">
+                <div class="about-img-main">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80" alt="Restaurace interiér">
+                </div>
+                <div class="about-img-secondary">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Restaurace">
+                </div>
+                <div class="about-experience">
+                    <div class="about-experience-number">20+</div>
+                    <div class="about-experience-text">Let tradice</div>
+                </div>
+            </div>
+            <div class="about-content" data-aos="fade-left">
+                <div class="section-label">Náš příběh</div>
+                <h2 class="section-title">Autentické chutě <span>Pákistánu</span></h2>
+                <p class="about-text">Restaurace RANA přináší do Prahy autentické chutě pákistánské a indické kuchyně. Naši zkušení kuchaři připravují každé jídlo s láskou a péčí, používají tradiční recepty a čerstvé koření dovážené přímo z Pákistánu.</p>
+                <p class="about-text">Specializujeme se na tandoor speciality, aromatické biryani, bohaté curry omáčky a čerstvě pečený naan chléb. Každý pokrm je připravován na objednávku, aby si zachoval svou autentickou chuť a vůni.</p>
+                <div class="about-features">
+                    <div class="about-feature">
+                        <div class="about-feature-icon"><i class="fas fa-fire"></i></div>
+                        <div>
+                            <h4>Tandoor Pec</h4>
+                            <p>Tradiční hliněná pec pro grilování a pečení</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="about-feature-icon"><i class="fas fa-leaf"></i></div>
+                        <div>
+                            <h4>Čerstvé Koření</h4>
+                            <p>Dovážíme přímo z Pákistánu</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="about-feature-icon"><i class="fas fa-seedling"></i></div>
+                        <div>
+                            <h4>Vegetariánské</h4>
+                            <p>Široký výběr bezmasých jídel</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="about-feature-icon"><i class="fas fa-pepper-hot"></i></div>
+                        <div>
+                            <h4>Ostrost dle přání</h4>
+                            <p>Přizpůsobíme dle vaší chuti</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="stat-icon"><i class="fas fa-utensils"></i></div>
+                <div class="stat-number" data-count="120" data-suffix="+">0</div>
+                <div class="stat-text">Jídel v Menu</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="stat-icon"><i class="fas fa-smile"></i></div>
+                <div class="stat-number" data-count="15000" data-suffix="+">0</div>
+                <div class="stat-text">Spokojených hostů</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="stat-icon"><i class="fas fa-award"></i></div>
+                <div class="stat-number" data-count="20" data-suffix="+">0</div>
+                <div class="stat-text">Let zkušeností</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="stat-icon"><i class="fas fa-star"></i></div>
+                <div class="stat-number" data-count="4" data-suffix=".5 ★">0</div>
+                <div class="stat-text">Hodnocení</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SPECIALITIES -->
+<section class="specialities">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <div class="section-label">Z našeho menu</div>
+            <h2 class="section-title">Naše <span>Speciality</span></h2>
+            <div class="gold-divider"></div>
+            <p class="section-desc">Ochutnejte naše nejvyhledávanější pokrmy, které si získaly srdce tisíců hostů.</p>
+        </div>
+        <div class="spec-grid">
+            <div class="spec-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="spec-card-img">
+                    <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&q=80" alt="Murgh Karahi">
+                    <div class="spec-card-number">01</div>
+                </div>
+                <div class="spec-card-body">
+                    <h3 class="spec-card-title">Murgh Karahi</h3>
+                    <p class="spec-card-text">Kuřecí maso ve speciální omáčce z RANA — specialita pro 2 osoby. 550 Kč</p>
+                </div>
+            </div>
+            <div class="spec-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="spec-card-img">
+                    <img src="https://images.unsplash.com/photo-1545247181-516773cae754?w=600&q=80" alt="Gosht Karahi">
+                    <div class="spec-card-number">02</div>
+                </div>
+                <div class="spec-card-body">
+                    <h3 class="spec-card-title">Gosht Karahi</h3>
+                    <p class="spec-card-text">Jehněčí maso ve speciální omáčce z RANA — specialita pro 2 osoby. 625 Kč</p>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 50px;" data-aos="fade-up">
+            <a href="menu.html" class="btn btn-primary"><i class="fas fa-book-open"></i> Zobrazit Celé Menu</a>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <div class="section-label">Co říkají hosté</div>
+            <h2 class="section-title">Recenze <span>Našich Hostů</span></h2>
+            <div class="gold-divider"></div>
+        </div>
+        <div class="testimonial-slider" data-aos="fade-up">
+            <div class="testimonial-track">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Nejlepší pákistánské jídlo v Praze! Kuřecí Tikka Masala a čerstvý Garlic Naan jsou naprosto fantastické. Vřele doporučuji."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">MK</div>
+                        <div>
+                            <div class="testimonial-name">Martin K.</div>
+                            <div class="testimonial-role">Pravidelný host</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Autentické chutě, příjemná obsluha a skvělé polední menu za 130 Kč. Chodím sem pravidelně na oběd. Biryani je vynikající!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">LP</div>
+                        <div>
+                            <div class="testimonial-name">Lucie P.</div>
+                            <div class="testimonial-role">Recenzentka Google</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Gosht Karahi pro dva je zážitek! Obrovská porce, úžasná chuť. Obsluha velmi milá a ochotná. Určitě se sem budeme vracet."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">JN</div>
+                        <div>
+                            <div class="testimonial-name">Jan N.</div>
+                            <div class="testimonial-role">Food blogger</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-dots">
+                <button class="testimonial-dot active"></button>
+                <button class="testimonial-dot"></button>
+                <button class="testimonial-dot"></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HOURS & ORDER -->
+<section class="hours">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <div class="section-label">Navštivte nás</div>
+            <h2 class="section-title">Otevírací Doba & <span>Objednávky</span></h2>
+            <div class="gold-divider"></div>
+        </div>
+        <div class="hours-grid">
+            <div class="hours-card" data-aos="fade-right">
+                <h3>Otevírací Doba</h3>
+                <p class="hours-card-sub">
+                    <span class="open-status"></span>
+                </p>
+                <div class="hours-row"><span class="hours-day">Pondělí</span><span class="hours-time">11:30 – 16:00</span></div>
+                <div class="hours-row"><span class="hours-day">Úterý – Pátek</span><span class="hours-time">11:30 – 22:30</span></div>
+                <div class="hours-row"><span class="hours-day">Sobota – Neděle</span><span class="hours-time">12:00 – 22:30</span></div>
+                <div class="hours-note">
+                    <i class="fas fa-info-circle"></i> Jídla se připravují do 22:00
+                </div>
+            </div>
+            <div class="order-section" data-aos="fade-left">
+                <div class="order-card">
+                    <div class="order-card-icon"><i class="fas fa-motorcycle"></i></div>
+                    <div>
+                        <h4>Rozvoz přes Wolt</h4>
+                        <p>Objednejte si naše pokrmy z pohodlí domova přes aplikaci Wolt.</p>
+                    </div>
+                </div>
+                <div class="order-card">
+                    <div class="order-card-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <h4>Telefonická rezervace</h4>
+                        <p>Zavolejte nám na <a href="tel:+420721809084" style="color:var(--primary-light)">+420 721 809 084</a> a zarezervujte si stůl.</p>
+                    </div>
+                </div>
+                <div class="order-card">
+                    <div class="order-card-icon"><i class="fas fa-box-open"></i></div>
+                    <div>
+                        <h4>Jídlo s sebou</h4>
+                        <p>Jakékoliv jídlo z menu zabalíme s sebou. Box s sebou 10 Kč.</p>
+                    </div>
+                </div>
+                <div class="order-card">
+                    <div class="order-card-icon"><i class="fas fa-sun"></i></div>
+                    <div>
+                        <h4>Polední Menu</h4>
+                        <p>Po–Pá 11:30–15:00 — výhodné polední menu od 130 Kč vč. rýže.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container" data-aos="fade-up">
+        <div class="section-label">Máte hlad?</div>
+        <h2 class="section-title">Přijďte Ochutnat <span>Pákistán</span></h2>
+        <p class="section-desc">Navštivte nás v Praze 8 – Libeň, nebo si objednejte rozvoz přes Wolt. Těšíme se na vás!</p>
+        <div class="hero-buttons" style="margin-top: 30px;">
+            <a href="menu.html" class="btn btn-primary"><i class="fas fa-utensils"></i> Hlavní Menu</a>
+            <a href="kontakt.html" class="btn btn-outline"><i class="fas fa-map-marker-alt"></i> Jak se k nám dostat</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">
+                    <div class="nav-logo-icon">R</div>
+                    <span class="nav-logo-text">RANA</span>
+                </a>
+                <p>Autentická pákistánská a indická kuchyně v srdci Prahy. Tradiční recepty, čerstvé ingredience a vášeň pro vaření.</p>
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/RanaPakistaniRestaurant/" target="_blank" class="footer-social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank" class="footer-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wolt.com/" target="_blank" class="footer-social" aria-label="Wolt"><i class="fas fa-motorcycle"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navigace</h4>
+                <a href="index.html">Domů</a>
+                <a href="menu.html">Hlavní Menu</a>
+                <a href="lunch-menu.html">Polední Menu</a>
+                <a href="napoje.html">Nápoje</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="kontakt.html">Kontakt</a>
+            </div>
+            <div class="footer-col">
+                <h4>Kontakt</h4>
+                <p><i class="fas fa-map-marker-alt" style="color:var(--primary);margin-right:8px"></i>Na Dědince 515/12<br>Praha 8, 180 00</p>
+                <p style="margin-top:10px"><i class="fas fa-phone-alt" style="color:var(--primary);margin-right:8px"></i><a href="tel:+420721809084">+420 721 809 084</a></p>
+                <p style="margin-top:10px"><i class="fas fa-envelope" style="color:var(--primary);margin-right:8px"></i><a href="mailto:rezervace@ranapakistani.cz">rezervace@ranapakistani.cz</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Otevírací Doba</h4>
+                <p>Po: 11:30 – 16:00<br>Út–Pá: 11:30 – 22:30<br>So–Ne: 12:00 – 22:30</p>
+                <p style="margin-top:12px"><span class="open-status"></span></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 RANA Pakistani Restaurant. Všechna práva vyhrazena.</p>
+            <p>Na Dědince 515/12, Praha 8 – Libeň</p>
+        </div>
+    </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" aria-label="Nahoru"><i class="fas fa-arrow-up"></i></button>
+
+<!-- SCRIPTS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nápojový Lístek | RANA Pakistani Restaurant</title>
+    <meta name="description" content="Nápojový lístek RANA Pakistani Restaurant – tradiční lassi, pákistánský čaj, džusy, pivo a nealkoholické nápoje.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+    <div class="preloader-logo">RANA</div>
+    <div class="preloader-spinner"></div>
+</div>
+
+<canvas id="particles-canvas"></canvas>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="nav-logo">
+            <div class="nav-logo-icon">R</div>
+            <span class="nav-logo-text">RANA</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Domů</a>
+            <a href="menu.html">Hlavní Menu</a>
+            <a href="lunch-menu.html">Polední Menu</a>
+            <a href="napoje.html" class="active">Nápoje</a>
+            <a href="galerie.html">Galerie</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="kontakt.html#rezervace" class="nav-cta">Rezervace</a>
+        </div>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<div class="mobile-nav">
+    <div class="mobile-nav-inner">
+        <a href="index.html">Domů</a>
+        <a href="menu.html">Hlavní Menu</a>
+        <a href="lunch-menu.html">Polední Menu</a>
+        <a href="napoje.html">Nápoje</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="kontakt.html#rezervace">Rezervace</a>
+    </div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+        <div class="section-label" data-aos="fade-up">Osvěžte se</div>
+        <h1 class="section-title" data-aos="fade-up" data-aos-delay="100">Nápojový <span>Lístek</span></h1>
+        <div class="gold-divider" data-aos="fade-up" data-aos-delay="150"></div>
+        <p class="section-desc" data-aos="fade-up" data-aos-delay="200">Tradiční pákistánské nápoje, lahodné čaje, džusy, pivo a nealkoholické nápoje.</p>
+        <div class="page-breadcrumb" data-aos="fade-up" data-aos-delay="250">
+            <a href="index.html">Domů</a> <span>/</span> Nápoje
+        </div>
+    </div>
+</section>
+
+<!-- DRINKS -->
+<section class="menu-section">
+    <div class="container">
+
+        <!-- Category Navigation -->
+        <div class="menu-category-nav-wrapper" data-aos="fade-up">
+            <div class="menu-category-nav-inner">
+                <span class="menu-nav-label"><i class="fas fa-glass-water-droplet"></i> Filtrovat podle kategorie</span>
+                <div class="menu-category-nav">
+                    <button class="menu-cat-btn drinks-btn active" data-cat="all"><i class="fas fa-th-large"></i> Vše</button>
+                    <button class="menu-cat-btn drinks-btn" data-cat="pakistanske"><i class="fas fa-star"></i> Pákistánské Speciality</button>
+                    <button class="menu-cat-btn drinks-btn" data-cat="teple"><i class="fas fa-mug-hot"></i> Teplé Nápoje</button>
+                    <button class="menu-cat-btn drinks-btn" data-cat="nealko"><i class="fas fa-glass-water"></i> Nealkoholické</button>
+                    <button class="menu-cat-btn drinks-btn" data-cat="pivo"><i class="fas fa-beer-mug-empty"></i> Pivo</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== PÁKISTÁNSKÉ SPECIALITY ==================== -->
+        <div class="menu-category" data-category="pakistanske">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title"><i class="fas fa-star" style="color:var(--primary);margin-right:10px;"></i> Pákistánské Speciality · <span>Pakistani Specials</span></h2>
+                <p class="menu-category-sub">Tradiční jogurtové nápoje — osvěžující a lahodné</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Lassi Sweet</h3>
+                        </div>
+                        <span class="menu-item-price">65 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tradiční pákistánský jogurtový nápoj — sladký</p>
+                    <p class="menu-item-desc-en">Traditional Pakistani sweet yogurt drink</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Lassi Salt</h3>
+                        </div>
+                        <span class="menu-item-price">65 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tradiční pákistánský jogurtový nápoj — slaný</p>
+                    <p class="menu-item-desc-en">Traditional Pakistani salty yogurt drink</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Mango Lassi</h3>
+                        </div>
+                        <span class="menu-item-price">75 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jogurtový nápoj s mangem</p>
+                    <p class="menu-item-desc-en">Yogurt drink with mango</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag">⭐ Oblíbené</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Banana Lassi</h3>
+                        </div>
+                        <span class="menu-item-price">75 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Jogurtový nápoj s banánem</p>
+                    <p class="menu-item-desc-en">Yogurt drink with banana</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== TEPLÉ NÁPOJE ==================== -->
+        <div class="menu-category" data-category="teple">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title"><i class="fas fa-mug-hot" style="color:var(--primary);margin-right:10px;"></i> Teplé Nápoje · <span>Hot Drinks</span></h2>
+                <p class="menu-category-sub">Pákistánské čaje a klasika</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Pakistani Chai</h3>
+                        </div>
+                        <span class="menu-item-price">50 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Tradiční pákistánský čaj s mlékem a kořením</p>
+                    <p class="menu-item-desc-en">Traditional Pakistani tea with milk & spices</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Kashmiri Chai</h3>
+                        </div>
+                        <span class="menu-item-price">60 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Růžový kašmírský čaj s kardamomem a pistáciemi</p>
+                    <p class="menu-item-desc-en">Pink Kashmiri tea with cardamom & pistachios</p>
+                    <div class="menu-item-tags"><span class="menu-item-tag">⭐ Oblíbené</span></div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Černý čaj</h3>
+                        </div>
+                        <span class="menu-item-price">40 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Klasický černý čaj</p>
+                    <p class="menu-item-desc-en">Black tea</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Zelený čaj</h3>
+                        </div>
+                        <span class="menu-item-price">40 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Zelený čaj</p>
+                    <p class="menu-item-desc-en">Green tea</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== NEALKOHOLICKÉ ==================== -->
+        <div class="menu-category" data-category="nealko">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title"><i class="fas fa-glass-water" style="color:var(--primary);margin-right:10px;"></i> Nealkoholické Nápoje · <span>Soft Drinks</span></h2>
+                <p class="menu-category-sub">Džusy, limonády a voda</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Mango Juice</h3>
+                        </div>
+                        <span class="menu-item-price">55 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Mangový džus</p>
+                    <p class="menu-item-desc-en">Mango juice</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Pomerančový džus</h3>
+                        </div>
+                        <span class="menu-item-price">55 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Čerstvý pomerančový džus</p>
+                    <p class="menu-item-desc-en">Fresh orange juice</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Coca-Cola / Sprite / Fanta</h3>
+                            <span class="menu-item-weight">0.33 l</span>
+                        </div>
+                        <span class="menu-item-price">40 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Nealkoholický nápoj</p>
+                    <p class="menu-item-desc-en">Soft drink</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Coca-Cola / Sprite / Fanta</h3>
+                            <span class="menu-item-weight">0.5 l</span>
+                        </div>
+                        <span class="menu-item-price">55 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Nealkoholický nápoj</p>
+                    <p class="menu-item-desc-en">Soft drink</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Minerální voda</h3>
+                            <span class="menu-item-weight">0.33 l</span>
+                        </div>
+                        <span class="menu-item-price">35 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Perlivá / neperlivá</p>
+                    <p class="menu-item-desc-en">Sparkling / Still water</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Minerální voda</h3>
+                            <span class="menu-item-weight">0.5 l</span>
+                        </div>
+                        <span class="menu-item-price">45 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Perlivá / neperlivá</p>
+                    <p class="menu-item-desc-en">Sparkling / Still water</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== PIVO ==================== -->
+        <div class="menu-category" data-category="pivo">
+            <div class="menu-category-header">
+                <h2 class="menu-category-title"><i class="fas fa-beer-mug-empty" style="color:var(--primary);margin-right:10px;"></i> Pivo · <span>Beer</span></h2>
+                <p class="menu-category-sub">Točené pivo a nealkoholické pivo</p>
+            </div>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Pilsner Urquell</h3>
+                            <span class="menu-item-weight">0.5 l</span>
+                        </div>
+                        <span class="menu-item-price">55 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Točené pivo</p>
+                    <p class="menu-item-desc-en">Draught beer</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Pilsner Urquell</h3>
+                            <span class="menu-item-weight">0.3 l</span>
+                        </div>
+                        <span class="menu-item-price">35 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Točené pivo</p>
+                    <p class="menu-item-desc-en">Draught beer</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <div>
+                            <h3 class="menu-item-name">Birell</h3>
+                            <span class="menu-item-weight">0.5 l</span>
+                        </div>
+                        <span class="menu-item-price">35 Kč</span>
+                    </div>
+                    <p class="menu-item-desc">Nealkoholické pivo</p>
+                    <p class="menu-item-desc-en">Non-alcoholic beer</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- INFO BANNER -->
+        <div class="info-banner" data-aos="fade-up">
+            <div class="info-banner-item">
+                <i class="fas fa-credit-card"></i>
+                <span><strong>Platbu kartou nepřijímáme</strong> / We do not accept card payments</span>
+            </div>
+            <div class="info-banner-item">
+                <i class="fas fa-clock"></i>
+                <span>Nápoje podáváme <strong>do 22:00</strong></span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container" data-aos="fade-up">
+        <div class="section-label">K pití i k jídlu</div>
+        <h2 class="section-title">Podívejte se na naše <span>Menu</span></h2>
+        <p class="section-desc">Naše nápoje dokonale doplní autentické pákistánské pokrmy.</p>
+        <div class="hero-buttons" style="margin-top: 30px;">
+            <a href="menu.html" class="btn btn-primary"><i class="fas fa-utensils"></i> Hlavní Menu</a>
+            <a href="lunch-menu.html" class="btn btn-outline"><i class="fas fa-sun"></i> Polední Menu</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">
+                    <div class="nav-logo-icon">R</div>
+                    <span class="nav-logo-text">RANA</span>
+                </a>
+                <p>Autentická pákistánská a indická kuchyně v srdci Prahy. Tradiční recepty, čerstvé ingredience a vášeň pro vaření.</p>
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/RanaPakistaniRestaurant/" target="_blank" class="footer-social"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank" class="footer-social"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wolt.com/" target="_blank" class="footer-social"><i class="fas fa-motorcycle"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navigace</h4>
+                <a href="index.html">Domů</a>
+                <a href="menu.html">Hlavní Menu</a>
+                <a href="lunch-menu.html">Polední Menu</a>
+                <a href="napoje.html">Nápoje</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="kontakt.html">Kontakt</a>
+            </div>
+            <div class="footer-col">
+                <h4>Kontakt</h4>
+                <p><i class="fas fa-map-marker-alt" style="color:var(--primary);margin-right:8px"></i>Na Dědince 515/12<br>Praha 8, 180 00</p>
+                <p style="margin-top:10px"><i class="fas fa-phone-alt" style="color:var(--primary);margin-right:8px"></i><a href="tel:+420721809084">+420 721 809 084</a></p>
+                <p style="margin-top:10px"><i class="fas fa-envelope" style="color:var(--primary);margin-right:8px"></i><a href="mailto:rezervace@ranapakistani.cz">rezervace@ranapakistani.cz</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Otevírací Doba</h4>
+                <p>Po: 11:30 – 16:00<br>Út–Pá: 11:30 – 22:30<br>So–Ne: 12:00 – 22:30</p>
+                <p style="margin-top:12px"><span class="open-status"></span></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 RANA Pakistani Restaurant. Všechna práva vyhrazena.</p>
+            <p>Na Dědince 515/12, Praha 8 – Libeň</p>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" aria-label="Nahoru"><i class="fas fa-arrow-up"></i></button>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
